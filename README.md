@@ -1,3 +1,5 @@
+> **⚠️ Archived.** This repository is no longer maintained. It has been superseded by **[Touchstone](https://github.com/SecureLayer/touchstone)** — the same security-assessment tool, continued under a new name, with new checks and an AGPL-3.0 license. This repo is kept for reference only.
+
 # Security CLI Assessment Script 🛡️🛡️🛡️
 
 ## A Python security‑assessment script that scans mutliples items (shell history, Homebrew, SSH keys, VSCode extensions...) to detect vulnerabilities, outdated software and leaks. 
